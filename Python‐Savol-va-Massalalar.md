@@ -7,9 +7,13 @@
 >     **6-m** Paralelepepidning tomonlari a, b, c kiritilsin va uning hajmi va to'la sirti aniqlansin. V=a*b*c, S=2*(a*b+a*c+c*b)
 >     **7-m** Doiraning radiusi R kiritilsin va uningn uzunligi va yuzasi aniqlansin. L=2*pi*R, S=pi*R**2.
 >     **8-m** Ikki son a va b kiritilsin va ularning A o'rta arifmetigi aniqlansin. A=(a+b)/2
->     **9-m**
->     **9-m**
->     **9-m**
->     **9-m**
+>     **9-m** Nolga teng bo'lmagan ikki son kiritilsin va ularning ko'paytmasi, yig'indisi va har birining kivadrati aniqlansin.
+>     **10-m** To'g'ri uchburchakning kattitlari a va b kiritilsin, gipotenuzasi va perimetri aniqlansin. c=sqrt(a**2+b**2) , p=a+b+c
+>     **11-m**Nolga teng bo'lmagan ikki son kiritilsin va ularning ko'paytmasi, yig'indisi va har birining moduli aniqlansin.
+>     **12-m**Ikki son a va b kiritilsin va ularning G o'rta geometrigi aniqlansin. G=sqrt(a*b)
+>     **13-m**
+>     **14-m**
+>     **15-m**
+
 
  
