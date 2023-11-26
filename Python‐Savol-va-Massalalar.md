@@ -7,4 +7,9 @@
 >     **6-m** Paralelepepidning tomonlari a, b, c kiritilsin va uning hajmi va to'la sirti aniqlansin. V=a*b*c, S=2*(a*b+a*c+c*b)
 >     **7-m** Doiraning radiusi R kiritilsin va uningn uzunligi va yuzasi aniqlansin. L=2*pi*R, S=pi*R**2.
 >     **8-m** Ikki son a va b kiritilsin va ularning A o'rta arifmetigi aniqlansin. A=(a+b)/2
+>     **9-m**
+>     **9-m**
+>     **9-m**
+>     **9-m**
+
  
